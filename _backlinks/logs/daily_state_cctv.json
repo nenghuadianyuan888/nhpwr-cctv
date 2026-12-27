@@ -25,10 +25,25 @@
       "status": "root_domain_only",
       "detail": "DevElif 仅接受主域 nhpwr.com（子域提交返回 422），由主域统一提交",
       "at": "2026-12-27T12:32:19+08:00"
+    },
+    "telegraph": {
+      "status": "published",
+      "url": "https://telegra.ph/视频监控远供询价要提供哪些参数6项资料清单--Nenghua-CCTV-Remote-Power-12-27",
+      "detail": "Telegraph 新页面已发布，指向 https://cctv.nhpwr.com/news/daily-20261227-10/",
+      "at": "2026-12-27T12:32:22+08:00"
     }
   },
   "telegraph": {
-    "pages": []
+    "pages": [
+      {
+        "date": "2026-12-27",
+        "url": "https://telegra.ph/视频监控远供询价要提供哪些参数6项资料清单--Nenghua-CCTV-Remote-Power-12-27",
+        "title": "视频监控远供：询价要提供哪些参数？6项资料清单 | Nenghua CCTV Remote Power",
+        "target": "https://cctv.nhpwr.com/news/daily-20261227-10/",
+        "at": "2026-12-27T12:32:22+08:00"
+      }
+    ],
+    "access_token": "77af29c07bdab39e10fe8e2823e478d17410b8759ebafac96e205a827d5d"
   },
-  "updated_at": "2026-12-27T12:32:19+08:00"
+  "updated_at": "2026-12-27T12:32:22+08:00"
 }
