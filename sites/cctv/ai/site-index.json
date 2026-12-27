@@ -34,7 +34,7 @@
    "lang": "zh",
    "type": "",
    "title": "视频监控远距离供电_监控远供电源_雪亮工程前端远供-能华",
-   "description": "视频监控远距离供电方案与设备：一个集中电源点供一片监控立杆，主干送 300–400V 直流，立杆处远端模块转 48V，IP67 抱杆安装，覆盖平安城市、雪亮工程、道路交通与园区监控，8 款设备成套选型。",
+   "description": "视频监控远距离供电方案与设备：一个集中电源点供一片监控立杆，主干送 400–1500V 直流，立杆处远端模块转 48V，IP67 抱杆安装，覆盖平安城市、雪亮工程、道路交通与园区监控，8 款设备成套选型。",
    "priority": "1.0"
   },
   {
@@ -52,7 +52,7 @@
    "lang": "zh",
    "type": "",
    "title": "监控远供局端设备_集中电源点升压电源发生器-能华",
-   "description": "监控远供局端设备：ZGY-SG 电源发生器在集中电源点升压至 DC 300–400V，按监控点位数量与总功率配容量，3–20km 级送出，适合平安城市、道路与园区监控。",
+   "description": "监控远供局端设备：ZGY-SG 电源发生器在集中电源点升压至 DC 400–1500V，按监控点位数量与总功率配容量，3–20km 级送出，适合平安城市、道路与园区监控。",
    "priority": "0.85"
   },
   {
@@ -61,7 +61,7 @@
    "lang": "zh",
    "type": "",
    "title": "监控远供电源发生器_ZGY-SG系列_集中电源点升压-能华",
-   "description": "ZGY-SG 系列远供电源发生器：AC 380V 输入、DC 300–400V 输出，10–60kW 多型号，具备软启动、限流、绝缘监测与并机扩容，适用于监控集中电源点升压与 3–20km 级前端供电。",
+   "description": "ZGY-SG 系列远供电源发生器：AC 380V 输入、DC 400–1500V 输出，10–60kW 多型号，具备软启动、限流、绝缘监测与并机扩容，适用于监控集中电源点升压与 3–20km 级前端供电。",
    "priority": "0.9"
   },
   {
@@ -88,7 +88,7 @@
    "lang": "zh",
    "type": "",
    "title": "监控远供末端设备_立杆远端机_终端智能转换柜-能华",
-   "description": "监控远供末端设备：ZGY-RT 远端机与 ZGY-ATS 终端智能电源转换柜，把 300–400V 远供母线降压为 DC 48V / AC 220V，安装在立杆、点位箱与监控机房。",
+   "description": "监控远供末端设备：ZGY-RT 远端机与 ZGY-ATS 终端智能电源转换柜，把 400–1500V 远供母线降压为 DC 48V / AC 220V，安装在立杆、点位箱与监控机房。",
    "priority": "0.85"
   },
   {
@@ -97,7 +97,7 @@
    "lang": "zh",
    "type": "",
    "title": "监控终端智能电源转换柜_ZGY-ATS系列_监控箱与机房-能华",
-   "description": "ZGY-ATS 系列终端智能电源转换柜，将 DC 200–400V 远供母线转换为 AC 220V 与 DC 48V，5–30kVA，室内 IP54 / 户外 IP55 可选，适用于监控机房、弱电间与多路监控集中供电箱。",
+   "description": "ZGY-ATS 系列终端智能电源转换柜，将 DC 400–1500V 远供母线转换为 AC 220V 与 DC 48V，5–30kVA，室内 IP54 / 户外 IP55 可选，适用于监控机房、弱电间与多路监控集中供电箱。",
    "priority": "0.9"
   },
   {
@@ -106,7 +106,7 @@
    "lang": "zh",
    "type": "",
    "title": "监控远供远端机_ZGY-RT系列_立杆与点位降压-能华",
-   "description": "ZGY-RT 系列远程供电系统远端机，1–10kW，将 DC 300–400V 降压为 DC 48V / AC 220V，IP65 壁挂/落地、IP66 不锈钢防腐，适用于监控立杆、路侧点位与多路摄像机集中点位。",
+   "description": "ZGY-RT 系列远程供电系统远端机，1–10kW，将 DC 400–1500V 降压为 DC 48V / AC 220V，IP65 壁挂/落地、IP66 不锈钢防腐，适用于监控立杆、路侧点位与多路摄像机集中点位。",
    "priority": "0.9"
   },
   {
@@ -133,7 +133,7 @@
    "lang": "zh",
    "type": "",
    "title": "监控户外一体化远供电源柜_ZGY-OI系列_立杆窄体-能华",
-   "description": "ZGY-OI 系列户外一体化远供电源柜，3–15kW，窄体一体化设计，DC 300–400V 输入、DC 48V / AC 220V 输出，IP65 壁挂/落地，IP66 不锈钢防腐，适用于立杆、壁挂与占地受限的监控点位。",
+   "description": "ZGY-OI 系列户外一体化远供电源柜，3–15kW，窄体一体化设计，DC 400–1500V 输入、DC 48V / AC 220V 输出，IP65 壁挂/落地，IP66 不锈钢防腐，适用于立杆、壁挂与占地受限的监控点位。",
    "priority": "0.9"
   },
   {
@@ -142,7 +142,7 @@
    "lang": "zh",
    "type": "",
    "title": "监控铸铝防水远供电源模块_ZGY-M系列_IP67抱杆安装-能华",
-   "description": "ZGY-M 系列铸铝防水远供电源模块，5–10kW，IP67 防护，压铸铝壳体，抱杆/挂墙安装，输入 DC 300–400V，输出 DC 48V，适用于单点或双路摄像机、门禁与通信点位的抱杆安装。",
+   "description": "ZGY-M 系列铸铝防水远供电源模块，5–10kW，IP67 防护，压铸铝壳体，抱杆/挂墙安装，输入 DC 400–1500V，输出 DC 48V，适用于单点或双路摄像机、门禁与通信点位的抱杆安装。",
    "priority": "0.9"
   },
   {
@@ -151,7 +151,7 @@
    "lang": "zh",
    "type": "",
    "title": "监控铝壳远供电源模块_ZGY-ML系列_IP66立杆轻量化-能华",
-   "description": "ZGY-ML 系列铝壳室外远供电源模块，3–8kW，铝型材壳体轻量化设计，IP66 防护，抱杆/挂墙安装，DC 300–400V 转 DC 48V，适用于立杆摄像机、狭窄杆体与空间受限的监控点位。",
+   "description": "ZGY-ML 系列铝壳室外远供电源模块，3–8kW，铝型材壳体轻量化设计，IP66 防护，抱杆/挂墙安装，DC 400–1500V 转 DC 48V，适用于立杆摄像机、狭窄杆体与空间受限的监控点位。",
    "priority": "0.9"
   },
   {
@@ -340,7 +340,7 @@
    "lang": "zh",
    "type": "",
    "title": "监控远供非标定制：怎么远程监控？RS485、告警与重启配置_监控远供_能华",
-   "description": "监控远供非标定制：围绕7km、1.0kW、25mm²铜芯典型工况，说明运维监控与告警的取值、计算与配置要点。",
+   "description": "监控远供非标定制：围绕7km、1.0kW、16mm²铜芯典型工况，说明运维监控与告警的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -349,7 +349,7 @@
    "lang": "zh",
    "type": "",
    "title": "监控远供质保：后期要扩容，主干线和回路怎么预留？_监控远供_能华",
-   "description": "监控远供质保：围绕6km、2.0kW、35mm²铜芯典型工况，说明扩容与改造的取值、计算与配置要点。",
+   "description": "监控远供质保：围绕6km、2.0kW、16mm²铜芯典型工况，说明扩容与改造的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -358,7 +358,7 @@
    "lang": "zh",
    "type": "",
    "title": "监控远供采购清单：拓扑怎么布？点对点、集中供多点与分段比较_监控远供_能华",
-   "description": "监控远供采购清单：围绕5km、1.75kW、35mm²铜芯典型工况，说明典型拓扑与分段的取值、计算与配置要点。",
+   "description": "监控远供采购清单：围绕5km、1.75kW、16mm²铜芯典型工况，说明典型拓扑与分段的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -367,7 +367,7 @@
    "lang": "zh",
    "type": "",
    "title": "监控远供价格：防雷接地怎么做？SPD分级与IP等级选择_监控远供_能华",
-   "description": "监控远供价格：围绕4km、1.5kW、25mm²铜芯典型工况，说明防雷接地与IP防护的取值、计算与配置要点。",
+   "description": "监控远供价格：围绕4km、1.5kW、16mm²铜芯典型工况，说明防雷接地与IP防护的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -385,7 +385,7 @@
    "lang": "zh",
    "type": "",
    "title": "监控远供和光伏：电缆截面怎么选？7km回路核算示例_监控远供_能华",
-   "description": "监控远供和光伏：围绕7km、1.0kW、25mm²铜芯典型工况，说明电缆截面与敷设的取值、计算与配置要点。",
+   "description": "监控远供和光伏：围绕7km、1.0kW、16mm²铜芯典型工况，说明电缆截面与敷设的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -394,7 +394,7 @@
    "lang": "zh",
    "type": "",
    "title": "监控远供改造：局端容量选多大？并机与N+1配置说明_监控远供_能华",
-   "description": "监控远供改造：围绕6km、2.0kW、35mm²铜芯典型工况，说明局端容量选择的取值、计算与配置要点。",
+   "description": "监控远供改造：围绕6km、2.0kW、16mm²铜芯典型工况，说明局端容量选择的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -403,7 +403,7 @@
    "lang": "zh",
    "type": "",
    "title": "卡口远供：负载怎么统计？同时率与20%余量的取法_监控远供_能华",
-   "description": "卡口远供：围绕5km、1.75kW、35mm²铜芯典型工况，说明负载统计与同时率的取值、计算与配置要点。",
+   "description": "卡口远供：围绕5km、1.75kW、16mm²铜芯典型工况，说明负载统计与同时率的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -412,7 +412,7 @@
    "lang": "zh",
    "type": "",
    "title": "园区监控远供：压降怎么算？以4km、1.5kW为例_监控远供_能华",
-   "description": "园区监控远供：围绕4km、1.5kW、25mm²铜芯典型工况，说明距离与压降核算的取值、计算与配置要点。",
+   "description": "园区监控远供：围绕4km、1.5kW、16mm²铜芯典型工况，说明距离与压降核算的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -673,7 +673,7 @@
    "lang": "en",
    "type": "",
    "title": "CCTV Remote Power | Pole-mounted 48 V Step-down | NH POWER",
-   "description": "CCTV remote power systems: one central power point feeds a group of camera poles over a 300–400 V DC main line, with IP67 pole-mounted modules stepping down to 48 V for 12/24/48 V loads.",
+   "description": "CCTV remote power systems: one central power point feeds a group of camera poles over a 400–1500 V DC main line, with IP67 pole-mounted modules stepping down to 48 V for 12/24/48 V loads.",
    "priority": "1.0"
   },
   {
@@ -745,7 +745,7 @@
    "lang": "en",
    "type": "",
    "title": "Remote Feeding System Terminal ZGY-RT | CCTV Remote Power | NH POWER",
-   "description": "Remote Feeding System Terminal (ZGY-RT): Steps the 300–400 V DC feeder down to 48 V or 220 V next to the load. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "description": "Remote Feeding System Terminal (ZGY-RT): Steps the 400–1500 V DC feeder down to 48 V or 220 V next to the load. View specifications, model table, protection, FAQ and request a sizing proposal.",
    "priority": "0.9"
   },
   {
@@ -969,8 +969,8 @@
    "rel": "en/news/voltage-drop/",
    "lang": "en",
    "type": "",
-   "title": "How to calculate voltage drop on a 300–400 V D | NH POWER",
-   "description": "How to calculate voltage drop on a 300–400 V DC feeder – practical guidance from NH POWER for cctv remote power projects.",
+   "title": "How to calculate voltage drop on a 400–1500 V  | NH POWER",
+   "description": "How to calculate voltage drop on a 400–1500 V DC feeder – practical guidance from NH POWER for cctv remote power projects.",
    "priority": "0.55"
   },
   {
