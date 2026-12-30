@@ -32,9 +32,9 @@
     },
     "telegraph": {
       "status": "published",
-      "url": "https://telegra.ph/监控供电距离计算询价要提供哪些参数6项资料清单--Nenghua-CCTV-Remote-Power-12-29",
-      "detail": "Telegraph 新页面已发布，指向 https://cctv.nhpwr.com/news/daily-20261229-10/",
-      "at": "2026-12-29T16:49:15+08:00"
+      "url": "https://telegra.ph/远距离12V供电不足询价要提供哪些参数6项资料清单--Nenghua-CCTV-Remote-Power-12-30",
+      "detail": "Telegraph 新页面已发布，指向 https://cctv.nhpwr.com/news/daily-20261230-10/",
+      "at": "2026-12-30T16:36:10+08:00"
     },
     "quukke": {
       "status": "published",
@@ -329,9 +329,16 @@
         "title": "监控供电距离计算：询价要提供哪些参数？6项资料清单 | Nenghua CCTV Remote Power",
         "target": "https://cctv.nhpwr.com/news/daily-20261229-10/",
         "at": "2026-12-29T16:49:15+08:00"
+      },
+      {
+        "date": "2026-12-30",
+        "url": "https://telegra.ph/远距离12V供电不足询价要提供哪些参数6项资料清单--Nenghua-CCTV-Remote-Power-12-30",
+        "title": "远距离12V供电不足：询价要提供哪些参数？6项资料清单 | Nenghua CCTV Remote Power",
+        "target": "https://cctv.nhpwr.com/news/daily-20261230-10/",
+        "at": "2026-12-30T16:36:10+08:00"
       }
     ],
     "access_token": "77af29c07bdab39e10fe8e2823e478d17410b8759ebafac96e205a827d5d"
   },
-  "updated_at": "2026-12-29T16:49:17+08:00"
+  "updated_at": "2026-12-30T16:36:10+08:00"
 }
