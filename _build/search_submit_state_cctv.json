@@ -1,13 +1,13 @@
 {
  "full_indexnow_at": "2026-12-27 09:51:19 +0800",
  "full_indexnow_count": 5197,
- "bing_sitemap_ping_at": "2026-12-31 14:35:11 +0800",
- "google_sitemap_ping_at": "2026-12-31 14:35:11 +0800",
+ "bing_sitemap_ping_at": "2026-12-31 18:48:12 +0800",
+ "google_sitemap_ping_at": "2026-12-31 18:48:12 +0800",
  "last_run": {
-  "at": "2026-12-31 14:35:11 +0800",
+  "at": "2026-12-31 18:48:11 +0800",
   "site": "cctv",
   "host": "cctv.nhpwr.com",
-  "url_count": 5238,
+  "url_count": 6265,
   "bing_sitemap_ping": [
    {
     "sitemap": "https://cctv.nhpwr.com/sitemap.xml",
