@@ -1,0 +1,42 @@
+{
+ "site": "CCTV Remote Power Systems",
+ "generated_at": "2027-01-02",
+ "faq": {
+  "zh": [
+   {
+    "q": "监控远供为什么用 48 V 而不是直接拉 12 V？",
+    "a": "同样的功率下，48 V 的线路电流约为 12 V 的四分之一，压降和线损都明显降低；到立杆后再就近降到 12 V/24 V 给摄像机，线径更省、距离更远。"
+   },
+   {
+    "q": "一个集中电源点能带多少根立杆？",
+    "a": "取决于总功率、最远立杆距离和电缆截面。常见做法是一个点位带 10–40 根立杆；把点位表、单杆功率与最远距离发给我们，工程师会分回路核算。"
+   },
+   {
+    "q": "抱杆模块需要额外做防水箱吗？",
+    "a": "铸铝模块本身为 IP67 防护，可直接抱杆或挂墙安装；接线端子与航空插头按规范压接并做防水处理，不需要再套一层防水箱。"
+   },
+   {
+    "q": "夜间补光灯开启后电压够不够？",
+    "a": "要把摄像机、补光灯、交换机与模块自身损耗按夜间峰值同时率统计，再按最远立杆核算压降；必要时提高送出电压或给补光灯单独分回路。"
+   }
+  ],
+  "en": [
+   {
+    "q": "Why use 48 V instead of running 12 V to each camera?",
+    "a": "At the same power, 48 V carries about one quarter of the current of 12 V, cutting voltage drop and line loss. Step down to 12 V/24 V locally at the pole for smaller cable and longer reach."
+   },
+   {
+    "q": "How many poles can one central power point feed?",
+    "a": "It depends on total power, farthest pole distance and cable size. Typical designs feed 10–40 poles per point; send the point list, per-pole load and farthest distance for circuit-by-circuit sizing."
+   },
+   {
+    "q": "Does a pole-mounted module need an extra waterproof box?",
+    "a": "No. The cast-aluminium module is IP67 and mounts directly on a pole or wall. Terminate the connectors properly for waterproofing; a second enclosure is not required."
+   },
+   {
+    "q": "Will voltage hold up when fill lights switch on at night?",
+    "a": "Count cameras, fill lights, switches and module losses at the night peak, then check drop at the farthest pole. Raise transmission voltage or give fill lights a separate circuit if needed."
+   }
+  ]
+ }
+}

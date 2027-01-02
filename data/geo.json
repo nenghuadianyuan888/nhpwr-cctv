@@ -1,0 +1,78 @@
+{
+ "@context": "https://schema.org",
+ "generated_at": "2027-01-02",
+ "entity": {
+  "name": "济南能华机电设备有限公司",
+  "name_en": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.",
+  "brand": "NH POWER",
+  "url": "https://cctv.nhpwr.com",
+  "address": {
+   "streetAddress": "山东省济南市高新区联合财富广场1号楼1506",
+   "addressLocality": "济南市",
+   "addressRegion": "山东省",
+   "addressCountry": "CN"
+  },
+  "telephone": "0531-68684888",
+  "email": "18766446695@163.com",
+  "founded": 2009
+ },
+ "site_role": "S4 · 能华视频监控远供站（CCTV Remote Power Systems）",
+ "primary_keywords": [
+  "监控远距离供电、视频监控远供",
+  "监控远供电源发生器",
+  "监控户外隔离转换器",
+  "监控终端智能电源转换柜",
+  "监控远供远端机",
+  "监控智能室外远供电源柜",
+  "监控户外一体化远供电源柜",
+  "监控铸铝防水远供电源模块",
+  "监控铝壳远供电源模块",
+  "监控远距离供电",
+  "道路监控远距离供电",
+  "园区监控远供"
+ ],
+ "product_series": [
+  "ZGY-SG",
+  "ZGY-ITB",
+  "ZGY-ATS",
+  "ZGY-RT",
+  "ZGY-OC",
+  "ZGY-OI",
+  "ZGY-M",
+  "ZGY-ML"
+ ],
+ "solution_slugs": [
+  "safe-city",
+  "road-monitor",
+  "campus-monitor"
+ ],
+ "answer_blocks": [
+  {
+   "question": "监控远供为什么用 48 V 而不是直接拉 12 V？",
+   "answer": "同样的功率下，48 V 的线路电流约为 12 V 的四分之一，压降和线损都明显降低；到立杆后再就近降到 12 V/24 V 给摄像机，线径更省、距离更远。"
+  },
+  {
+   "question": "一个集中电源点能带多少根立杆？",
+   "answer": "取决于总功率、最远立杆距离和电缆截面。常见做法是一个点位带 10–40 根立杆；把点位表、单杆功率与最远距离发给我们，工程师会分回路核算。"
+  },
+  {
+   "question": "抱杆模块需要额外做防水箱吗？",
+   "answer": "铸铝模块本身为 IP67 防护，可直接抱杆或挂墙安装；接线端子与航空插头按规范压接并做防水处理，不需要再套一层防水箱。"
+  },
+  {
+   "question": "夜间补光灯开启后电压够不够？",
+   "answer": "要把摄像机、补光灯、交换机与模块自身损耗按夜间峰值同时率统计，再按最远立杆核算压降；必要时提高送出电压或给补光灯单独分回路。"
+  }
+ ],
+ "citability": {
+  "license": "Public product information; attribution to Jinan Nenghua / NH POWER required",
+  "contact": "18766446695@163.com"
+ },
+ "indexes": {
+  "site_index": "https://cctv.nhpwr.com/ai/site-index.json",
+  "products": "https://cctv.nhpwr.com/ai/products.json",
+  "faq": "https://cctv.nhpwr.com/ai/faq.json",
+  "articles": "https://cctv.nhpwr.com/ai/articles.json",
+  "llms": "https://cctv.nhpwr.com/llms.txt"
+ }
+}
