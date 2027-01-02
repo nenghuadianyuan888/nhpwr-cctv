@@ -32,9 +32,9 @@
     },
     "telegraph": {
       "status": "published",
-      "url": "https://telegra.ph/城市管廊卡口监控供电厂家怎么选资质案例与交付核验清单--Nenghua-CCTV-Remote-Power-01-01",
-      "detail": "Telegraph 新页面已发布，指向 https://cctv.nhpwr.com/news/daily-20270101-10/",
-      "at": "2027-01-01T16:53:21+08:00"
+      "url": "https://telegra.ph/城市管廊监控前端箱供电日常怎么维护月度与季度巡检清单--Nenghua-CCTV-Remote-Power-01-02",
+      "detail": "Telegraph 新页面已发布，指向 https://cctv.nhpwr.com/news/daily-20270102-10/",
+      "at": "2027-01-02T16:28:17+08:00"
     },
     "quukke": {
       "status": "published",
@@ -350,9 +350,16 @@
         "title": "城市管廊卡口监控供电厂家怎么选？资质、案例与交付核验清单 | Nenghua CCTV Remote Power",
         "target": "https://cctv.nhpwr.com/news/daily-20270101-10/",
         "at": "2027-01-01T16:53:21+08:00"
+      },
+      {
+        "date": "2027-01-02",
+        "url": "https://telegra.ph/城市管廊监控前端箱供电日常怎么维护月度与季度巡检清单--Nenghua-CCTV-Remote-Power-01-02",
+        "title": "城市管廊监控前端箱供电日常怎么维护？月度与季度巡检清单 | Nenghua CCTV Remote Power",
+        "target": "https://cctv.nhpwr.com/news/daily-20270102-10/",
+        "at": "2027-01-02T16:28:17+08:00"
       }
     ],
     "access_token": "77af29c07bdab39e10fe8e2823e478d17410b8759ebafac96e205a827d5d"
   },
-  "updated_at": "2027-01-01T16:53:23+08:00"
+  "updated_at": "2027-01-02T16:28:17+08:00"
 }
